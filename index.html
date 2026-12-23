@@ -120,7 +120,7 @@
   <div class="kicker">ErlebnisRadar</div>
   <h1>Impressum &amp; Datenschutz</h1>
   <!-- 🔴 Bei jeder inhaltlichen Änderung dieses Datum anpassen. -->
-  <div class="updated">Stand: 24. Oktober 2026 · gilt für iPhone und Android</div>
+  <div class="updated">Stand: 23. Dezember 2026 · gilt für iPhone und Android</div>
 
   <nav class="toc">
     <ol>
@@ -194,8 +194,9 @@
     ErlebnisRadar zeigt Veranstaltungen in deiner Region, für iPhone und
     Android. Die App lässt sich <strong>ohne Registrierung und ohne
     Nutzerkonto</strong> verwenden. Standort und Benachrichtigungen sind
-    freiwillig. Es gibt <strong>keine Werbung, kein Nutzerprofil und kein
-    Tracking</strong>. Erhoben werden anonyme Gesamtzahlen zur Reichweite
+    freiwillig. Es gibt <strong>keine Werbung, kein Nutzerprofil auf einem
+    Server und kein Tracking</strong>; was die App für Abzeichen und
+    Empfehlungen braucht, bleibt auf deinem Gerät. Erhoben werden anonyme Gesamtzahlen zur Reichweite
     (siehe „Reichweite“) und – nur mit deiner Einwilligung – eine
     Nutzungsanalyse (siehe „Nutzungsanalyse“).
   </p>
@@ -231,7 +232,7 @@
 
   <h3>Reichweite (anonyme Zählung)</h3>
   <p>
-    Einmal täglich zählen wir, wie viele anonyme Nutzer-IDs es gibt, wie
+    Einmal täglich wird gezählt, wie viele anonyme Nutzer-IDs es gibt, wie
     viele neu hinzugekommen sind, wie viele in den letzten 1, 7 und 30
     Tagen aktiv waren und wie viele an einem späteren Tag als dem ersten
     wiederkamen (je Tag der ersten Nutzung zusammengefasst). Grundlage sind
@@ -298,12 +299,14 @@
     über den Apple Push Notification Service. Für die wöchentlichen
     Empfehlungen und die Erinnerung an Favoriten abonniert die App „Themen“,
     die sich aus deinen gewählten Orten, Kategorien und favorisierten Events
-    ergeben, sowie ein allgemeines Thema für Hinweise an alle. Die Themen
-    werden bei Google verarbeitet, nicht in einer eigenen Datenbank.
+    ergeben, sowie ein allgemeines Thema für seltene Hinweise an alle
+    („Rundnachrichten“). Die Themen werden bei Google verarbeitet, nicht in
+    einer eigenen Datenbank.
   </p>
   <p>
     Abschalten kannst du die Mitteilungen in den Geräteeinstellungen oder in
-    der App unter Einstellungen → Benachrichtigungen.
+    der App unter Einstellungen → Benachrichtigungen; dort lassen sich auch
+    nur die Rundnachrichten abbestellen.
   </p>
   <span class="legal-basis">Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO (Einwilligung, jederzeit widerrufbar)</span>
 
@@ -389,8 +392,8 @@
     <a href="https://erlebnisradar.sasuware.de/einreichen/">erlebnisradar.sasuware.de/einreichen</a>
     einreichen. Dabei werden dieselben Angaben verarbeitet; für Rückfragen ist dort
     die Angabe einer E-Mail-Adresse erforderlich. Das Formular setzt keine Cookies
-    und bindet keine Inhalte Dritter ein; die Übermittlung erfolgt direkt an unsere
-    Datenbank bei Google Firebase.
+    und bindet keine Inhalte Dritter ein; die Übermittlung erfolgt direkt an die
+    Datenbank von ErlebnisRadar bei Google Firebase.
   </p>
   <span class="legal-basis">Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Bearbeitung deiner Einreichung)</span>
 
@@ -414,7 +417,7 @@
     veröffentlicht.
   </p>
   <p>
-    Den Kalender für deine Website lädt der Browser deiner Besucher von unserem Server bei
+    Den Kalender für deine Website lädt der Browser deiner Besucher vom Server von ErlebnisRadar bei
     Google Firebase; dabei wird, wie bei jedem Abruf einer Website, die IP-Adresse
     übermittelt. Der Kalender setzt keine Cookies und speichert nichts im Browser.
   </p>
@@ -437,6 +440,24 @@
     Über Einstellungen → „App-Daten zurücksetzen“ lassen sie sich auch direkt
     löschen. Die Schüttel-Funktion wertet den Bewegungssensor ausschließlich
     auf dem Gerät aus.
+  </p>
+  <p>
+    <strong>Abzeichen (ab Version 2.1.0):</strong> Für die Abzeichen merkt sich
+    die App auf deinem Gerät, welche Events du mit „Ich war da“ als besucht
+    markiert hast (Name, Kategorie, Ort, Termin), welche Funktionen du schon
+    genutzt hast und wann ein Abzeichen freigeschaltet wurde. Diese Angaben
+    werden nicht übertragen. Sie bleiben beim Zurücksetzen der App-Daten
+    erhalten und werden beim Löschen der App entfernt. Teilst du ein Abzeichen,
+    erzeugt die App ein Bild und übergibt es an die App, die du dafür auswählst.
+  </p>
+  <p>
+    <strong>Empfehlungen „Für dich“ (ab Version 2.1.0):</strong> Aus den
+    Kategorien und Orten der Events, die du ansiehst, merkst oder besuchst,
+    berechnet die App auf deinem Gerät, was dich interessieren könnte, und
+    sortiert damit die Events auf der Startseite. Diese Gewichte werden nicht
+    übertragen; ältere verlieren mit der Zeit an Gewicht. Abschalten kannst du
+    die Empfehlungen unter Einstellungen → Entdecken, löschen über „App-Daten
+    zurücksetzen“.
   </p>
 
   <h3>Schriftarten</h3>
@@ -488,14 +509,17 @@
     <li><strong>Meldungen</strong> werden gelöscht, sobald sie bearbeitet sind und nicht mehr benötigt werden.</li>
     <li><strong>Absturzberichte</strong> speichert Firebase Crashlytics 90 Tage.</li>
     <li><strong>Nutzungsanalyse</strong> (nur mit Einwilligung): 2 Monate in Firebase Analytics, 14 Monate im Export (Google BigQuery, Speicherort EU).</li>
-    <li><strong>Die anonyme Nutzer-ID</strong> wird gespeichert, solange sie zur Absicherung von Bewertungen benötigt wird. Auf Wunsch löschen wir sie (siehe „Deine Rechte“).</li>
+    <li><strong>Die anonyme Nutzer-ID</strong> wird gespeichert, solange sie zur Absicherung von Bewertungen benötigt wird. Auf Wunsch lösche ich sie (siehe „Deine Rechte“).</li>
     <li><strong>Nutzerzahlen und Aufrufzähler</strong> enthalten keine personenbezogenen Daten und werden als Statistik aufbewahrt.</li>
   </ul>
 
   <h3>Keine automatisierte Entscheidungsfindung</h3>
   <p>
-    Eine automatisierte Entscheidungsfindung einschließlich Profiling findet
-    nicht statt. Die Angabe von Daten ist, abgesehen von den Pflichtfeldern
+    Eine automatisierte Entscheidungsfindung im Sinne von Art. 22 DSGVO findet
+    nicht statt. Die Empfehlungen „Für dich“ werden ausschließlich auf deinem
+    Gerät berechnet und haben keine rechtliche oder ähnlich erhebliche
+    Wirkung; die zugrunde liegenden Angaben erhalte weder ich noch ein
+    Dritter. Die Angabe von Daten ist, abgesehen von den Pflichtfeldern
     beim Einreichen eines Events, freiwillig.
   </p>
 </section>
